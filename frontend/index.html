@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyStream | Economics: Oligopoly</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="main-layout">
+
+  <aside class="source-panel">
+    <div class="logo-area">
+      <i class="fas fa-brain"></i>
+      <span>Notebook<strong>AI</strong></span>
+    </div>
+
+    <div class="source-section">
+      <label>Video Summary</label>
+      <div class="video-card">
+        <div class="video-container">
+          <iframe
+            src="https://www.youtube.com/embed/Ec19ljjvlCI"
+            title="Oligopoly – Kinked Demand Curve"
+            frameborder="0"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="video-info">
+          <h4>Oligopoly: Kinked Demand Curve</h4>
+          <p>EconplusDal • Core concepts explained</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="source-section">
+      <label>Reading Material</label>
+      <div class="pdf-item active"
+           onclick="window.open('assets/oligopoly-chapter-AQA.pdf', '_blank')">
+        <i class="fas fa-file-pdf"></i>
+        <div>
+          <span>oligopoly chapter AQA.pdf</span>
+          <small>Concentration ratios & Cartels</small>
+        </div>
+      </div>
+    </div>
+  </aside>
+  <main class="chat-workspace">
+
+    <header class="workspace-nav">
+      <div class="status-tab">
+        <span class="pulse-dot"></span>
+        Interactive Dialogue: <strong>AQA Economics</strong>
+      </div>
+    </header>
+
+
+    <div id="chat" class="chat-feed">
+      <div class="chat-bubble">
+        <div class="bot-icon">T</div>
+        <div class="text-content">
+          <p>Welcome to our Economics study session!</p>
+          <p>I’ve analyzed the <strong>Oligopoly</strong> chapter.</p>
+          <p>You can ask about price rigidity, kinked demand curve, cartels, or firm behavior.</p>
+        </div>
+      </div>
+    </div>
+
+ 
+    <div class="input-footer">
+      <div class="composer-box">
+        <textarea
+          id="question"
+          rows="1"
+          placeholder="Ask your teacher a question..."
+          oninput="autoExpand(this)">
+        </textarea>
+
+        <div class="composer-actions">
+          <button class="tool-btn" onclick="toggleMic(this)">
+            <i class="fas fa-microphone"></i>
+          </button>
+          <button class="send-btn" onclick="ask()">
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

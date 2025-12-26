@@ -1,0 +1,289 @@
+0:00 hi everybody let's in this video look at
+0:02 oligopoly in detail focusing on the
+0:04 kingom man Curve Model of studying
+0:07 oligopoly we're going to look at it in
+0:09 the same way as always we're going to
+0:10 start with characteristics we're then
+0:12 going to go to our King demand curve
+0:14 diagram then we're going to look at the
+0:15 conclusions that we can take from this
+0:17 this is part one of our oligopoly study
+0:20 we can also use Game Theory to map olop
+0:23 Behavior that's going to be the next
+0:24 video so stay tuned for that after this
+0:27 let's go straight into the
+0:28 characteristics that define oligopoly a
+0:31 very very realistic Market structure
+0:33 here well olig means few so we can say
+0:36 that there are a few firms that dominate
+0:37 the market being more precise than that
+0:40 we can say that there is a high
+0:41 concentration ratio what does that mean
+0:43 well we normally say as economists no
+0:45 more than seven firms with collectively
+0:48 around 70% market share that's kind of
+0:51 how we Define an oligopoly these firms
+0:53 will have differentiated Goods unique
+0:55 Goods which means that they are price
+0:57 makers here we say there are high
+0:59 barriers to entry and exit an
+1:01 oligopolistic markets the major barriers
+1:03 to entry startup costs economies of
+1:06 scale sunk costs brand loyalty they tend
+1:09 to be quite strong we say that in
+1:12 oligopolistic markets there is
+1:14 interdependence this is a defining
+1:16 feature of an oligopoly Market along
+1:19 with number one probably the most
+1:20 important characteristic here what is
+1:22 interdependence interdependence means
+1:25 that firms don't make decisions on their
+1:27 own independently no they make their
+1:30 choices they make decisions based on the
+1:33 actions and all the reactions of rival
+1:36 firms so they don't just make decisions
+1:38 independently on their own they think
+1:40 about what their Rivals are going to do
+1:42 they think about rival firms first and
+1:44 then make decisions so that's
+1:46 interdependence firms make decisions
+1:48 based on the actions and or reactions of
+1:50 rival firms very important
+1:52 characteristic and because of that we
+1:54 often see price rigidity we're going to
+1:55 study how in a second using the king
+1:57 demander model so it's there isn't much
+2:00 competition on price prices tend to be
+2:02 sticky or rigid we see a lot of
+2:04 non-price competition therefore
+2:06 competition based on branding
+2:08 advertising quality of product quality
+2:11 of service that kind of thing and also
+2:14 because of interdependence profit
+2:16 maximization is not necessarily here the
+2:19 sole objective of firms firms don't make
+2:21 decisions independently they always
+2:23 think about what their Rivals are doing
+2:25 what their Rivals are going to do and if
+2:27 you think about oligopoly as a dog fight
+2:29 a dog fight for market share firms are
+2:32 very close to having control over the
+2:34 market Monopoly power in the market and
+2:37 therefore anything that they can do
+2:39 that's going to give them that power
+2:40 they are going to do if that means
+2:42 profit maximization is the best then by
+2:44 all means but if it means a different
+2:45 objective is better then they'll pursue
+2:47 that so it makes knowing the objective
+2:50 very difficult in truth we don't know
+2:51 what the objective of firms are in
+2:53 oligopoly therefore we say that profit
+2:55 Max is not always the sole objective you
+2:57 think of this as a dog fight for market
+2:59 share whatever objective allows a firm
+3:02 to get there is what the objective of
+3:03 firm is going to be so understanding
+3:05 these characteristics can we look at any
+3:07 real life examples yeah there are some
+3:08 really good ones let's look at Global
+3:10 oligopoly examples we can take the
+3:13 global soft drink industry absolutely a
+3:15 duopoly between Coca-Cola and Pepsi the
+3:17 global car industry is a good example
+3:20 OPEC is a legal oligopoly um very good
+3:23 example right the uh petroleum exporting
+3:26 countries here OPEC but we take the UK
+3:29 there are some great examples of UK
+3:30 oligopoly the UK Supermarket industry
+3:34 the UK energy industry the UK
+3:36 Supermarket fuel providers uh UK bus
+3:39 Market UK Airline Market whether it's
+3:42 short hall or Long Haul Airline some
+3:43 brilliant examples of oligopoly and the
+3:45 characteristics will fit here but can we
+3:48 map oligopoly Behavior due to
+3:50 interdependence it's very difficult but
+3:52 one tool to help us is the king demand
+3:54 curve model here what can we learn from
+3:56 this the king demand curve can nicely
+3:58 illustrate inter dependence and can lead
+4:01 us to our conclusion of price rigidity
+4:03 in two ways the first way to use kingd
+4:05 demand curve is to understand that firms
+4:08 don't want to change their price let's
+4:10 understand how here so the price in the
+4:12 market is currently at P1 it is settled
+4:15 there and the theory goes that around P1
+4:18 there are differing elasticities of
+4:20 demand we can see that above P1 there is
+4:22 a price elastic demand curve and we can
+4:25 see that below P1 there is a price
+4:27 inelastic demand curve differing price
+4:30 elasticities of demand around the price
+4:32 in the market of P1 therefore it makes
+4:34 no sense for a firm to change their
+4:36 price let's take an example and say a
+4:38 firm raises their price from P1 to P2 we
+4:41 can see here that quantity demanded is
+4:43 going to decrease but decrease
+4:46 proportionately more than the increase
+4:48 in price why is that as a firm moves on
+4:51 to the price elastic part of the demand
+4:53 curve that's because of interdependence
+4:55 other firms will not follow this price
+4:57 rise looking to gain market shares
+5:00 other firms are going to keep that price
+5:01 at P1 and undercut this firm so the firm
+5:04 that's raised that price is going to
+5:05 suffer all the other firms in the market
+5:07 will keep that price at P1 demand is
+5:09 going to drop off significantly and as a
+5:11 result market share is going to decrease
+5:14 total revenue is going to decrease for
+5:15 this firm what a stupid decision when
+5:18 olop is all about a dog fight for market
+5:20 share so raising price above P1 makes
+5:23 absolutely no sense because of
+5:24 interdependence and how other firms will
+5:27 react what about reducing price let's
+5:29 say this firm goes for a big decrease in
+5:31 price from P1 to P3 here big decrease in
+5:35 price well we can see because of the law
+5:37 of demand demand is going to increase
+5:39 from q1 to Q3 but proportionately less
+5:43 than the reduction in price and that's
+5:44 clear to see here as this firm now moves
+5:47 onto the price inelastic portion of the
+5:49 demand curve why is that why is the
+5:52 proportional increase in quantity
+5:54 demanded going to be less than the fall
+5:56 in price well that's because of other
+5:58 firms and how they're going to react act
+6:00 other firms are going to follow looking
+6:01 to protect their market share they're
+6:03 going to follow and get into a price war
+6:05 with this firm as a result of that total
+6:08 revenue is going to decrease remember if
+6:10 we reduce price and demand is priced
+6:12 inelastic total revenue is going to fall
+6:14 and net overtime there is going to be no
+6:16 change in market share so even a price
+6:19 reduction is not in the best interest of
+6:21 the firm as they move onto the price in
+6:23 elastic portion of the demand curve here
+6:25 so it's clear from the very basic King
+6:28 demand curve model that firms don't want
+6:30 to change their price raising price
+6:32 they'll lose market share and reducing
+6:34 price they won't gain any market share
+6:36 in the long run they're going to lose
+6:37 Revenue in both cases here so changing
+6:40 price altering price from P1 makes no
+6:43 sense for the firm because of
+6:45 interdependence therefore there is an
+6:46 argument of price rigidity in oligopoly
+6:49 but there is another way we can use King
+6:50 demanda we can enhance it and understand
+6:52 why firms don't need to change their
+6:54 price and that comes from drawing the
+6:57 marginal revenue curve the marginal
+6:59 revenue curve is going to look something
+7:01 like this remember Mr is always twice as
+7:04 steep as AR so twice as steep there but
+7:06 then it's going to possess a vertical
+7:08 gap before being twice as steep as the
+7:11 second part of the AR curve join
+7:14 everything together we have an MR curve
+7:15 that looks like that you don't need to
+7:18 understand why the Mr curve has got a
+7:20 vertical Gap in it but if you want to
+7:21 know just click on this link I've
+7:23 explained it why there is a vertical Gap
+7:25 when we draw the Mr curve in the king
+7:27 demand curve model you can understand it
+7:29 there but that's what it looks like the
+7:30 Mr curve with a vertical Gap in it and
+7:33 the idea is that if costs change within
+7:36 this Gap so let's say cost increase
+7:37 we're going to draw marginal cost MC1
+7:40 and cost to increase to
+7:43 mc2 the idea is as long as costs change
+7:46 within this vertical Gap if the
+7:48 oligopolist is a profit maximizer
+7:51 producing where MC equals Mr in any case
+7:55 they're going to be charging a price of
+7:56 P1 and understand that by looking at
+7:58 this diagram so if the oligopolist is a
+8:01 profit maximizer producing where mcals
+8:03 Mr in both cases mcal Mr is going to
+8:07 give us a quantity here of q1
+8:09 remembering that we read the price of
+8:11 the AR curve as long as quantity is at
+8:13 q1 the price is always going to be
+8:15 reading off the AR curve P1 so we can
+8:19 understand that because there is a
+8:21 vertical Gap in the Mr curve here as
+8:24 long as costs change within this
+8:25 vertical Gap a profit maximizing
+8:28 oligopolist producing mcal Mr will
+8:31 always charge a price of P1 I.e firms
+8:34 don't need to change their price
+8:35 potentially if costs were to change
+8:37 within this vertical Gap this is a very
+8:39 theoretical idea but you can see how we
+8:41 can extend the king demander model to
+8:43 give us a second reason behind price
+8:46 rigidity that's fantastic now let's
+8:48 understand sum up all the conclusions we
+8:50 can get from the King demander model
+8:52 conclusion number one is that even
+8:54 though it doesn't make any sense for a
+8:56 firm to do so there could well be price
+8:58 competition in an oligopoly market we've
+9:01 said that raising price or reducing
+9:02 price doesn't make sense but firms may
+9:05 still try and reduce price in order to
+9:07 gain market share to out compete Rivals
+9:09 known as the price War so even though we
+9:11 said it doesn't make sense it doesn't
+9:12 mean out there in the real world firms
+9:14 don't give it a go we look at uh
+9:16 Supermarket providers in the UK as a
+9:18 good example you see a lot of price Wars
+9:20 and price competition there and also
+9:22 short hole airlines in the UK uh
+9:24 competition is based around reducing
+9:26 price and price Wars but the second
+9:29 conclusion which is probably more
+9:30 logical here is that we'll see a lot of
+9:32 nonprice competition if we agree that
+9:34 prices tend to stay sticky and rigid at
+9:36 P1 it makes sense for there to be more
+9:38 nonprice competition like we see with
+9:40 the global soft drink industry as an
+9:42 example competition on branding
+9:44 advertising and quality absolutely but
+9:46 also we can see here that
+9:47 interdependence is annoying right
+9:50 interdependence is frustrating it means
+9:52 you can't see much price competition it
+9:54 means firms are always kind of looking
+9:56 at what their Rivals are doing how their
+9:57 Rivals are going to react and Etc and
+9:59 that's frustrating so there is a very
+10:01 strong Temptation in oligopoly to break
+10:04 into dependence and to collude together
+10:06 not have to worry about how Rivals are
+10:08 going to react worrying about what to do
+10:10 with your price if you're colluding you
+10:13 can act like a monopoly fix prices and
+10:15 make very high profits so there is that
+10:16 very strong temptation as well to ditch
+10:18 into dependence collude and fix prices
+10:21 and make very high profits this is only
+10:23 half the story we need to also
+10:25 understand how we can use Game Theory to
+10:27 map oligopoly Behavior stay tuned tuned
+10:29 for that video next thanks for watching
+10:31 guys
